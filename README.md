@@ -1,85 +1,25 @@
-# Modular Warehouse Automation Architecture Portfolio
-
-## Project Overview
-This project implements a modular automation architecture for a robotic warehouse cell, integrating PLC control, robotics, SCADA visualization, and cloud-based remote monitoring.
-
-## Objectives
-- Standardize automation templates for multi-site deployment  
-- Enable remote diagnostics and predictive maintenance  
-- Demonstrate system architecture design methodology  
-
-## System Components
-
-### Hardware
-- Yaskawa Motoman Robot (Simulated)
-- PLC (Siemens / Beckhoff / Codesys)
-- Conveyor System
-- Vision Camera
-- Safety System (PLCs, relays, light curtains)
-
-### Software
-- PLC Logic (IEC 61131-3)
-- Robot Programs (Handshake Protocols)
-- SCADA Visualization
-- Python Middleware
-- SQL Database
-- OPC UA and MQTT Communication
-
-## Folder Structure
-- architecture_diagrams  
-- plc_code  
-- robot_programs  
-- scada_screens  
-- python_middleware  
-- sql_schema  
-- documentation  
-
-## Key Features
-- Modular PLC Function Blocks  
-- Robot-PLC Handshake Interface  
-- SCADA KPI Dashboard  
-- Alarm and Event Logging  
-- Cloud-Based Remote Monitoring  
-
-##Finished project outlined Below.
-
-# Modular-Warehouse-Automation-Architecture
-
-## System Architecture
-
-![System Architecture](architecture_diagrams/system_architecture.png)
-
-This diagram shows PLC control, robot integration, SCADA visualization, Python middleware, and cloud monitoring architecture.
-
 # Modular Warehouse Automation Architecture
 
-## Overview
-This project demonstrates a modular warehouse automation system integrating:
+Independent engineering design study by Victor Olaye exploring modular PLC control, robotics integration, SCADA and middleware for a warehouse cell.
 
-- **PLC Layer**: Siemens/Beckhoff function blocks for conveyor, robot handshake, alarms, and state machines.
-- **Middleware Layer**: Python OPC UA client/server and MQTT publisher to transmit telemetry.
-- **SCADA Layer**: JSON configurations for trends, alarms, and KPI dashboards.
-- **Architecture**: System diagram showing data flow PLC → OPC UA → MQTT → SCADA → Cloud.
+## Architecture
 
----
+![System architecture](architecture_diagrams/system_architecture.png)
 
-## Architecture Diagram
-![System Architecture](architecture_diagrams/system_architecture.png)
+The design explores PLC function blocks, robot handshakes, OPC UA and MQTT telemetry, SCADA visualisation and remote monitoring.
 
----
+## Repository structure
 
-## Folder Structure
-- `plc_code/`: Modular PLC function blocks.
-- `python_middleware/`: OPC UA client/server scripts and MQTT publisher.
-- `scada_config/`: SCADA dashboard configuration files (alarms, trends, KPI).
-- `docs/`: Documentation, architecture overview, test plans, and specs.
+- [Architecture diagrams](architecture_diagrams/)
+- [Additional diagrams](diagrams/)
+- [PLC logic](plc_code/)
+- [Robot programs](robot_programs/)
+- [Python middleware](python_middleware/)
+- [SCADA configuration](scada_config/)
+- [Design and testing documentation](docs/)
 
----
+## Engineering considerations
 
-## Running the System
+Review component documentation and configuration before local execution. Dependencies, hardware interfaces and integration tests must be verified for the target environment. This design is not a validated production or safety-control system.
 
-### 1. Activate Python Virtual Environment
-```powershell
-cd python_middleware
-.\venv\Scripts\Activate.ps1
-
+[Professional website](https://victorolaye.com)
